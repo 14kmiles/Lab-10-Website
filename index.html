@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Miles Clarke - Personal Site</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <img src="images/portrait.jpg" alt="Portrait of Miles Clarke" class="portrait">
+            <div>
+                <h1>Miles Clarke</h1>
+                <p class="tagline">Student at California State University, Northridge</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Short Bio -->
+        <section class="section">
+            <h2>About Me</h2>
+            <p>
+                I am a 4th year student at California State University, Northridge,
+                studying Computer Informatin Technology (CIT). I am interested in snowboarding, fashion, grinding out work, and spending quality time with friends and family. 		This page is a simple overview of my 		
+		background, experience, and current
+                classes for this semester.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="section">
+            <h2>Education</h2>
+            <ul class="info-list">
+                <li>
+                    <strong>California State University, Northridge</strong><br>
+                    B.A. in CIT &bull; Expected Graduation: May 2027
+                </li>
+                <li>
+		<strong>California State University, Northridge</strong><br>
+                    Minor in Asian American Studies
+		</li>
+            </ul>
+        </section>
+
+        <!-- Work Experience -->
+        <section class="section">
+            <h2>Work Experience</h2>
+            <ul class="info-list">
+                <li>
+                    <strong> DA </strong>, Amazon <span class="dates"> Oct 2024 – Present</span><br>
+                    <span class="location"> Chatsworth, California </span><br>
+                   
+                </li>
+                
+            </ul>
+        </section>
+
+        <!-- Career Interests -->
+        <section class="section">
+            <h2>Career Interests</h2>
+            <p>
+                I am interested in pursuing a career in cloud engineering/computing, data science/analytics, network administrator, IT/computer support. I enjoy working on 		projects that involve problem solving, Java, HTML, AWS/Azure/GCP, database management, Linux.
+            </p>
+        </section>
+
+        <!-- Courses Table -->
+        <section class="section">
+            <h2>Courses This Semester</h2>
+            <table class="courses-table">
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Section #</th>
+                        <th>No. of Credits</th>
+                        <th>Days of Class Meeting</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Replace these sample rows with your real classes -->
+                    <tr>
+                        <td>CIT 210/210L - Operating Systems Management</td>
+                        <td>16548/16527</td>
+                        <td>4</td>
+                        <td>Mon / Wed</td>
+                    </tr>
+                    <tr>
+                        <td>CIT 270/270L - AWS Web Service Training </td>
+                        <td>16528/16812</td>
+                        <td>4</td>
+                        <td>Fri / Sat</td>
+                    </tr>
+                    <tr>
+                        <td>IS 312 - Systems and Technologies for Managers</td>
+                        <td>13495</td>
+                        <td>3</td>
+                        <td>Mon / Wed</td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Miles Clarke</p>
+        </div>
+        <script>
+            // Simple script to show current year in footer
+            document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    </footer>
+</body>
+</html>
